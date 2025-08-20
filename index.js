@@ -3,6 +3,8 @@ const database = require('./services/database')
 
 const app = express()
 
+app.use(express.json())
+
 app.use(require('./routes/categoryRoute'))
 app.use(require('./routes/productRoute'))
 
